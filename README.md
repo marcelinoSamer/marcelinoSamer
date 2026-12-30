@@ -1,95 +1,16 @@
-<div align="center">
+# Marcelino Samer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Marcelino%20Samer&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Quantum%20Annealing%20Researcher%20%C2%B7%20Software%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+Software engineer and techpreneur. I build software products. Some are open source, some are closed. This is my street.
 
-<a href="https://www.linkedin.com/in/marcelino-sedhum-599aa5324/">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Searching+for+low-energy+states...;in+QUBO+landscapes,+and+in+codebases.;AUC+%E2%80%94+Computer+Engineering+%2B+Mathematics;Quantum+annealing+%C2%B7+QAOA+%C2%B7+RF+localization;Open+source,+by+default.&font=Fira+Code&center=true&width=650&height=45&color=A78BFA&vCenter=true&size=22&pause=1800"/>
-</a>
+<p align="center"><a href="https://github.com/marcelinoSamer/Kredits."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kredits-dark.svg"><img src="assets/kredits-light.svg" alt="Kredits, an open shop" align="top"></picture></a><a href="https://github.com/marcelinoSamer/juniornerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/juniornerd-dark.svg"><img src="assets/juniornerd-light.svg" alt="juniornerd, an open shop" align="top"></picture></a><a href="https://brtrecom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brtr-dark.svg"><img src="assets/brtr-light.svg" alt="Brtr, closed with the lights on" align="top"></picture></a><a href="https://github.com/marcelinoSamer/EatDust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eatdust-dark.svg"><img src="assets/eatdust-light.svg" alt="Eat Dust, a building site" align="top"></picture></a><a href="https://www.linkedin.com/in/marcelino-sedhum-599aa5324/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/vacant-dark-mobile.svg"><source media="(max-width: 600px)" srcset="assets/vacant-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vacant-dark.svg"><img src="assets/vacant-light.svg" alt="A vacant lot on Main St. Your idea?" align="top"></picture></a></p>
 
-</div>
+- [Kredits](https://github.com/marcelinoSamer/Kredits.): a finance app that never goes online. No account, no cloud.
+- [juniornerd](https://github.com/marcelinoSamer/juniornerd): takes Claude Code from design to ship. `npx juniornerd`
+- [Brtr](https://brtrecom.com): trade what you own for what you want, no money involved. Closed source, but the lights are on.
+- [Eat Dust](https://github.com/marcelinoSamer/EatDust): a running app where something on horseback is chasing you. Still a building site.
 
-<br>
+## Behind the counter
 
-### `>` whoami
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-dark-mobile.svg"><source media="(max-width: 600px)" srcset="assets/skills-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="A shop cut open. Upstairs I am learning cybersecurity and networks. Downstairs: frontend with React, React Native and Next.js; backend with NestJS, Django, TypeScript and Python; DevOps with Docker, Kubernetes, Jenkins, Arch Linux and GitHub Actions." align="top"></picture></p>
 
-I work at the point where physics stops being abstract and starts being an optimization problem you actually have to solve. My research maps real-world combinatorial problems — currently multi-target RF-based indoor localization — onto QUBO formulations, and studies how quantum annealers and QAOA find their way to the bottom of the energy landscape compared to classical simulated annealing.
-
-The rest of the time I write TypeScript for a living: backend systems, APIs, and full-stack products for four different clients, ranging from social feed infrastructure to design-heavy client platforms. Same instinct either way — reduce the search space, kill the local minima, ship something that converges.
-
-```
-  energy
-    │  ╭─╮                         ╭──╮
-    │  │ ╰╮      ╭─╮      ╭──╮    ╭╯  │
-    │  │  ╰╮    ╭╯ ╰╮    ╭╯  ╰────╯   │
-    │  │   ╰────╯   ╰────╯            ╰── ground state (hopefully)
-    └──┴──────────────────────────────────────▶ configuration space
-       classical gets stuck here   quantum tunnels through
-```
-
-<br>
-
-### `>` currently annealing on
-
-- 🧲 **QUBO formulations for multi-target RF localization** — matroid structure for AP selection, benchmarked against simulated quantum annealing (SQA)
-- 🔁 **QAOA vs. quantum annealing** — where variational gate-based approaches hold up against dedicated annealing hardware, and where they don't
-- 🛠️ **A dev tool for local database visualization + AI-assisted codebase Q&A** — dogfooding it against my own client backends
-- 📽️ Building science-communication content on quantum computing — because the gap between "quantum is cool" and "quantum is *this specific mechanism*" is where most people get lost, and I'd rather close it than exploit it
-
-<br>
-
-### `>` stack
-
-<div align="center">
-
-**Quantum**
-<br>
-<img src="https://img.shields.io/badge/Qiskit-6929C4?logo=Qiskit&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/PennyLane-FF4081?logo=PennyLane&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/D--Wave%20Ocean-000000?logo=D-Wave&logoColor=white&style=for-the-badge">
-
-**Backend / Systems**
-<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/NestJS-E0234E?logo=NestJS&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/Node.js-339933?logo=Node.js&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/Python-3776AB?logo=Python&logoColor=white&style=for-the-badge">
-<img src="https://img.shields.io/badge/Django-092E20?logo=Django&logoColor=white&style=for-the-badge">
-
-**Frontend**
-<br>
-<img src="https://img.shields.io/badge/React-61DAFB?logo=React&logoColor=black&style=for-the-badge">
-<img src="https://img.shields.io/badge/React%20Native-61DAFB?logo=React&logoColor=black&style=for-the-badge">
-<img src="https://img.shields.io/badge/Next.js-000000?logo=Next.js&logoColor=white&style=for-the-badge">
-
-</div>
-
-<br>
-
-### `>` open source & contributions
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/marcelinoSamer/marcelinoSamer/output/github-metrics.svg" width="80%"/>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/marcelinoSamer/marcelinoSamer/output/snake.svg" width="80%"/>
-</div>
-
-<p align="center"><sub>Self-hosted via GitHub Actions (<code>.github/workflows/profile-assets.yml</code>) — regenerated daily, no third-party rate limits.</sub></p>
-
-<br>
-
-### `>` reach me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/marcelino-sedhum-599aa5324/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=LinkedIn&logoColor=white&style=for-the-badge">
-  </a>
-  <a href="mailto:marcelino.sedhum@aucegypt.edu">
-    <img src="https://img.shields.io/badge/Email-A78BFA?logo=Gmail&logoColor=white&style=for-the-badge">
-  </a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
-
-</div>
+Got an idea for the vacant lot? [Find me on LinkedIn](https://www.linkedin.com/in/marcelino-sedhum-599aa5324/).
